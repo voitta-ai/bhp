@@ -1,1 +1,3 @@
 data
+# Backend HOME directories hold settings.json with API keys. Never track them.
+home/
