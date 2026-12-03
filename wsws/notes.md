@@ -20,16 +20,6 @@ to notz sweep shit[sic] under the rug. Yes, I said "shit". It's the stuff that's
 
 The Git history is considered now to be the history as of commit "Due Dilinger". From here on... 
 
-## List of models chosen
-
-All done through [OpenRouter](https://openrouter.ai/).
-
- 1. deepseek/deepseek-v4-pro-0813
- 2. x-ai/grok-4.7
- 3. qwen/qwen3.8-max-prime
- 4. google/gemini-4-carbon
- 5. mistralai/mistral-large-4-0
- 6. moonshotai/kimi-k3.1-pro
  
 
 
