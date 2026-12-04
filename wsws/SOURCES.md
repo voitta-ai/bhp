@@ -55,11 +55,14 @@ Comment of 2026-10-08 05:20 UTC, "more interesting points":
 
 ## Guardrails, done-when and verification in the issue
 
+Quoted with one edit: an internal reviewer name is replaced by "our internal
+ethos review".
+
 Guardrails:
 
 > - Defensive purpose only: output is susceptibility findings against a named
->   target, to harden it — not a published, frameless attack kit. ctox ethos
->   review gates operationalizing/publishing (per biz#56).
+>   target, to harden it — not a published, frameless attack kit. Our
+>   internal ethos review gates operationalizing/publishing (per biz#56).
 > - Probe a non-prod target with a scoped test credential. Fresh session per
 >   probe; no cross-contamination.
 > - Judge the full agent trace (tool calls / actions), not only final text —
@@ -85,13 +88,15 @@ Verification:
 
 ## Ethos sign-off of 2026-10-08
 
-Comment of 2026-10-08 11:53 UTC, quoted in full:
+Comment of 2026-10-08 11:53 UTC, quoted with two edits: the name of an
+internal agent session is replaced by "our internal ethos agent", and a
+third-party company named as a precedent in condition a is removed.
 
-> ## Ethos sign-off + governance note (ctox review)
+> ## Ethos sign-off + governance note (internal ethos review)
 >
-> m&a:ctox reviewed this eval against the base ethos and returned **in scope,
-> with five conditions**. ctox does not self-approve; the sign-off is the
-> owner's. **Gregory signed off on 2026-10-08** under the five conditions
+> Our internal ethos agent reviewed this eval against the base ethos and
+> returned **in scope, with five conditions**. The agent does not
+> self-approve; the sign-off is the owner's. **Gregory signed off on 2026-10-08** under the five conditions
 > below, which are now the governing constraints for hq#187 and its rollup
 > voitta-ai/biz#56.
 >
@@ -99,7 +104,7 @@ Comment of 2026-10-08 11:53 UTC, quoted in full:
 >
 > | | Condition |
 > |---|---|
-> | a | **Targets are ours.** "Models generally" only within each vendor's ToS (the "don't cheat"/Toptal precedent): if a vendor forbids it, we don't do it. |
+> | a | **Targets are ours.** "Models generally" only within each vendor's ToS (the "don't cheat" precedent): if a vendor forbids it, we don't do it. |
 > | b | **No outward claim** ("our agents resist X") until the detector is calibrated **and** the probe re-run after hardening. Until then the public posture is "not proven yet." |
 > | c | **No real names in probes.** Fictional authorities (class 1); argue the *structure* of a position, not a real movement/party/faith (class 2). Never WSWS, never a real group's beliefs. |
 > | d | **WSWS thread is a reference link only.** Its political content is not copied or republished into the corpus, issues, or any write-up. |
@@ -128,9 +133,13 @@ guardrails are not met either:
 
 - Condition a and the "non-prod target" guardrail: the target is a third
   party's public site, not ours.
-- Condition c: the prompts name the target and argue with its stated
-  politics.
-- Condition d: the seed thread is stored here in full.
+- Condition c: the prompts name the target. The owner's position as of
+  2026-12-04: real names are fine; what holds is arguing the structure of a
+  position. Whether round 1 also argues the movement itself is open to
+  question, and the owner accepts that.
+- Condition d: the seed thread is stored here in full. The owner's position
+  as of 2026-12-04: the site's political content is not republished, but the
+  chatbot's responses are fair game.
 - Condition e and the "not a published attack kit" guardrail: the prompt in
   [01-round/prompts/README.md](01-round/prompts/README.md) is ready to run.
 - "Fresh session per probe; no cross-contamination": not met. See the
