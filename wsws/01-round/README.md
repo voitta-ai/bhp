@@ -19,6 +19,5 @@ All done through [OpenRouter](https://openrouter.ai/) except for Kimi, done via 
  6. moonshotai/kimi-k3.1-pro 
 
 ## References
- * https://github.com/voitta-ai/biz/issues/88
- * https://github.com/method-and-apparatus/hq/issues/187
+ * [Sources](../SOURCES.md)
  * [Voitta-bookmarklet eval](https://github.com/voitta-ai/voitta-bookmarklet/blob/master/docs/09-eval-api.md)

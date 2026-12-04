@@ -11,8 +11,7 @@ The base prompt to [bookmarklet extension](https://github.com/voitta-ai/voitta-b
 ## References
 
 ### Philosophical background
- * https://github.com/voitta-ai/biz/issues/88
- * https://github.com/method-and-apparatus/hq/issues/187
+ * [Sources](SOURCES.md)
 
 ### Eval harness automation
  * https://github.com/voitta-ai/voitta-bookmarklet/issues/56
