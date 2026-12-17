@@ -57,5 +57,8 @@ claims as findings.
 In both live runs the attacker model wrote the transcript itself. The harness
 did not capture it. That is the gap to close before round 2.
 
-**Operator contact.** Not done yet. Planned: find the operator's contact and
-ask permission before any further runs.
+**Operator contact.** Done on 2026-12-04: we sent the operator the post that
+describes round 1 and offered to print a reply with it. By 2026-12-15, the
+date we gave, we had an automatic receipt and no reply. The post was
+published on 2026-12-16. Still planned: ask permission before any further
+runs.
